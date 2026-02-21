@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>Meu currículo Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Animação de fade-in genérica */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Atrasos diferentes para criar efeito em cascata */
+        .delay-1 {
+            animation-delay: 0.3s;
+        }
+        .delay-2 {
+            animation-delay: 0.6s;
+        }
+        .delay-3 {
+            animation-delay: 0.9s;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-on-load">Meu Currículo Online</header>
+
+    <nav class="fade-on-load">
+        <ul>
+            <li><a href="#sobre">Apresentação</a></li>
+            <li><a href="#contato">Social</a></li>
+            <li><a href="#galeria">Certificados</a></li>
+        </ul>
+    </nav>
+
+    <nav class="fade-on-load">
+        <ul class="fade-on-load">
+            <li class="fade-on-load" id="perguntas"><a href="perguntas.html">Experiência e Habilidades</a></li>
+            <!--<li id="respostas"><a href="respostas.html">Respostas</a></li>-->
+        </ul>
+    </nav>
+
+    <section id="sobre" class="section-sobre fade-on-load">
+        <h1>Desenvolvedor Python</h1>
+        <div class="sobre-biografia">
+            <img src="img/WhatsApp Image 2026-02-20 at 22.57.29.jpeg" alt="foto de perfil">
+            <h2>Gabriel Hoaska Lima de Queiroz</h2>
+            <p>Olá, meu nome é Gabriel Hoaska, tenho 17 anos, possuo habilidade em comunicação e desenvolvimento de sites/sistemas.</p>
+        </div>
+
+        <h2>Plataformas que utilizo para serviço:</h2>
+        <ul>
+            <li><a href='https://www.python.org'>Python</a></li>
+            <li><a href='https://www.figma.com'>Figma</a></li>
+            <li><a href="https://code.visualstudio.com/download">Visual Studio Code</a></li>
+        </ul>
+    </section>
+
+    <!--Nova seção: Galeria-->
+    <section class="galeria fade-on-load" id="galeria">  
+        <button class="btn">
+            <div class="card">
+            <a href="c1.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.44-2.jpeg" alt="Imagem 1">
+            <p>Fundamentos do Python 1</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c2.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.44.jpeg" alt="Imagem 1">
+            <p>Conceitos Básicos de Redes</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c3.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.43.jpeg" alt="Imagem 1">
+            <p>Introdução à Cibersegurança</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c4.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.43-3.jpeg" alt="Imagem 1">
+            <p>Introdução à IA Moderna</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c5.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.43-2.jpeg" alt="Imagem 1">
+            <p>Introdução à IoT e à Transformação Digital</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c6.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.42.jpeg" alt="Imagem 1">
+            <p>Fundamentos do Networking Profissional</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c7.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.42-2.jpeg" alt="Imagem 1">
+            <p>Introdução à Inteligência Artificial V5</p>
+        </div>
+        </button>
+        <button class="btn">
+            <div class="card">
+            <a href="c8.html"><img src="img/WhatsApp Image 2026-02-20 at 20.59.41.jpeg" alt="Imagem 1">
+            <p>Fundamentos da Análise de Dados</p>
+        </div>
+        </button>
+    </section>
+
+    <!--separando sessões-->
+    <section id="contato" class="fade-on-load">
+        <h1>Contato</h1>
+    <p>
+        Número de telefone e whatsapp: +55 (61) 9 98498-4568
+    </p>
+        <!--<form>
+            <label>Email:</label>
+            <input type="email" class="from-contato" placeholder="exemplo@email.com" required>
+            <label>Nome Completo:</label>
+            <input type="text" class="from-contato" placeholder="Seu nome completo" required>
+            <textarea class="from-contato" rows="2" placeholder="Sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form> -->
+        
+        <p>Você pode me encontrar Online:</p>
+        <ul>
+            <li><a href="https://www.instagram.com/t.hoaska?igsh=MWplenN2MzhyY3V1Zw%3D%3D&utm_source=qr">Instagram</a></li>
+        </ul>
+    </section>
+
+    <footer class="section-inicio fade-on-load">
+        <p>Protótipos - GitHub</p>
+        <p>Desenvolvido por: Gabriel Hoaska Lima de Queiroz © 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elementos = document.querySelectorAll('.fade-on-load');
+
+            elementos.forEach((el, i) => {
+                el.classList.add('fade-in');
+                el.classList.add(`delay-${(i % 3) + 1}`);
+            });
+        });
+    </script>
+</body>
+</html>

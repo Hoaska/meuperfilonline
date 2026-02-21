@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Certificado 8</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Animação de fade-in genérica */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Atrasos diferentes para criar efeito em cascata */
+        .delay-1 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.6s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.9s;
+        }
+
+        /* Estilo do botão voltar */
+        #btn-back {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        #btn-back:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-on-load">Certificado 8</header>
+
+    <nav class="fade-on-load">
+        <ul>
+            <li><a href="index.html#sobre">Apresentação</a></li>
+            <li><a href="index.html#contato">Social</a></li>
+            <li><a href="index.html#galeria">Certificados</a></li>
+            <li><a href="perguntas.html">Experiência e Habilidades</a></li>
+        </ul>
+    </nav>
+
+    <!-- Criamos as sessões para cada parte do conteúdo -->
+    <section class="section-sobre fade-on-load">
+        <h1>Fundamentos da Análise de Dados</h1>
+        <p>
+            Análise de dados é o processo de examinar, limpar e modelar dados para descobrir informações úteis, conclusões e apoiar a tomada de decisões.
+            Envolve técnicas estatísticas, ferramentas de visualização e algoritmos para extrair insights de grandes volumes de dados.
+            <br />
+            É fundamental em diversos setores, como negócios, ciência e governo, para otimizar processos e prever tendências.
+        </p>
+
+        <p>O que é análise de dados?</p>
+        <ul>
+            <li>Coleta e limpeza: Obter dados brutos e prepará-los para análise.</li>
+            <li>Exploração: Identificar padrões e tendências iniciais.</li>
+            <li>Modelagem: Aplicar técnicas para prever ou classificar dados.</li>
+            <li>Visualização: Representar dados de forma gráfica para facilitar a compreensão.</li>
+        </ul>
+    </section>
+
+    <section class="section-sobre fade-on-load">
+        <p>Conceitos básicos:</p>
+        <ul>
+            <li>Estatística descritiva: Média, mediana, desvio padrão para resumir dados.</li>
+            <li>Ferramentas: Excel, Python (Pandas), R para análise.</li>
+            <li>Big data: Técnicas para lidar com volumes massivos de dados.</li>
+            <li>Ética: Garantir privacidade e evitar viés nos dados.</li>
+        </ul>
+    </section>
+
+    <button id="btn-back" type="button" onclick="window.location.href='index.html'" style="margin-top:20px;" class="fade-on-load">Voltar ao Início</button>
+
+    <footer class="section-inicio fade-on-load">
+        <p>Protótipos - GitHub</p>
+        <p>Desenvolvido por: Gabriel Hoaska Lima de Queiroz © 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elementos = document.querySelectorAll(".fade-on-load");
+
+            elementos.forEach((el, i) => {
+                el.classList.add("fade-in");
+                el.classList.add(`delay-${(i % 3) + 1}`); // Repete delays 1, 2, 3
+            });
+        });
+    </script>
+</body>
+</html>

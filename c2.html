@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conceitos Básicos de Redes</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Animação de fade-in genérica */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Atrasos diferentes para criar efeito em cascata */
+        .delay-1 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.6s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.9s;
+        }
+
+        /* Estilo do botão voltar */
+        #btn-back {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        #btn-back:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-on-load">Certificado 2</header>
+
+    <nav class="fade-on-load">
+        <ul>
+            <li><a href="index.html#sobre">Apresentação</a></li>
+            <li><a href="index.html#contato">Social</a></li>
+            <li><a href="index.html#galeria">Certificados</a></li>
+            <li><a href="perguntas.html">Experiência e Habilidades</a></li>
+        </ul>
+    </nav>
+
+    <!-- Criamos as sessões para cada parte do conteúdo -->
+    <section class="section-sobre fade-on-load">
+        <h1>Conceitos Básicos de Redes</h1>
+        <p>
+            Redes de computadores são sistemas que conectam dispositivos para compartilhar recursos e informações.
+            Elas permitem a comunicação entre computadores, servidores, dispositivos móveis e outros equipamentos.
+            <br />
+            As redes são fundamentais para a internet, empresas, comunicação e muito mais, facilitando o acesso a dados e serviços de forma eficiente.
+        </p>
+
+        <p>O que são redes?</p>
+        <ul>
+            <li>Conjunto de dispositivos interconectados: Computadores, roteadores, switches.</li>
+            <li>Compartilhamento de recursos: Arquivos, impressoras, internet.</li>
+            <li>Comunicação: Troca de dados via protocolos como TCP/IP.</li>
+            <li>Escalabilidade: Podem ser locais (LAN) ou globais (WAN).</li>
+        </ul>
+    </section>
+
+    <section class="section-sobre fade-on-load">
+        <p>Conceitos básicos:</p>
+        <ul>
+            <li>IP e endereçamento: Identificadores únicos para dispositivos na rede.</li>
+            <li>Protocolos: Regras para comunicação, como HTTP, FTP, DNS.</li>
+            <li>Topologias: Estruturas físicas ou lógicas, como estrela, anel, barramento.</li>
+            <li>Segurança: Firewalls, VPNs para proteger dados.</li>
+        </ul>
+    </section>
+
+    <button id="btn-back" type="button" onclick="window.location.href='index.html'" style="margin-top:20px;" class="fade-on-load">Voltar ao Início</button>
+
+    <footer class="section-inicio fade-on-load">
+        <p>Protótipos - GitHub</p>
+        <p>Desenvolvido por: Gabriel Hoaska Lima de Queiroz © 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elementos = document.querySelectorAll(".fade-on-load");
+
+            elementos.forEach((el, i) => {
+                el.classList.add("fade-in");
+                el.classList.add(`delay-${(i % 3) + 1}`); // Repete delays 1, 2, 3
+            });
+        });
+    </script>
+</body>
+</html>

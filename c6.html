@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Certificado 6</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Animação de fade-in genérica */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Atrasos diferentes para criar efeito em cascata */
+        .delay-1 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.6s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.9s;
+        }
+
+        /* Estilo do botão voltar */
+        #btn-back {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        #btn-back:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-on-load">Certificado 6</header>
+
+    <nav class="fade-on-load">
+        <ul>
+            <li><a href="index.html#sobre">Apresentação</a></li>
+            <li><a href="index.html#contato">Social</a></li>
+            <li><a href="index.html#galeria">Certificados</a></li>
+            <li><a href="perguntas.html">Experiência e Habilidades</a></li>
+        </ul>
+    </nav>
+
+    <!-- Criamos as sessões para cada parte do conteúdo -->
+    <section class="section-sobre fade-on-load">
+        <h1>Fundamentos do Networking Profissional</h1>
+        <p>
+            Networking profissional é o processo de construir e manter relacionamentos com pessoas em sua área de atuação ou relacionadas.
+            É essencial para o crescimento de carreira, oportunidades de emprego e desenvolvimento pessoal.
+            <br />
+            Envolve participar de eventos, usar plataformas como LinkedIn e cultivar conexões genuínas para troca de conhecimento e apoio mútuo.
+        </p>
+
+        <p>O que é networking profissional?</p>
+        <ul>
+            <li>Construção de relacionamentos: Criar uma rede de contatos profissionais.</li>
+            <li>Compartilhamento de conhecimento: Trocar ideias, experiências e oportunidades.</li>
+            <li>Oportunidades de carreira: Acesso a vagas, parcerias e mentoria.</li>
+            <li>Desenvolvimento pessoal: Aprender com outros e expandir horizontes.</li>
+        </ul>
+    </section>
+
+    <section class="section-sobre fade-on-load">
+        <p>Conceitos básicos:</p>
+        <ul>
+            <li>Plataformas: LinkedIn, eventos e conferências para conectar-se.</li>
+            <li>Elevador pitch: Apresentação breve e impactante de si mesmo.</li>
+            <li>Follow-up: Manter contato após o primeiro encontro.</li>
+            <li>Ética: Ser genuíno, oferecer valor antes de pedir.</li>
+        </ul>
+    </section>
+
+    <button id="btn-back" type="button" onclick="window.location.href='index.html'" style="margin-top:20px;" class="fade-on-load">Voltar ao Início</button>
+
+    <footer class="section-inicio fade-on-load">
+        <p>Protótipos - GitHub</p>
+        <p>Desenvolvido por: Gabriel Hoaska Lima de Queiroz © 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elementos = document.querySelectorAll(".fade-on-load");
+
+            elementos.forEach((el, i) => {
+                el.classList.add("fade-in");
+                el.classList.add(`delay-${(i % 3) + 1}`); // Repete delays 1, 2, 3
+            });
+        });
+    </script>
+</body>
+</html>

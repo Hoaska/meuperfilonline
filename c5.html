@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Certificado 5</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Animação de fade-in genérica */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Atrasos diferentes para criar efeito em cascata */
+        .delay-1 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.6s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.9s;
+        }
+
+        /* Estilo do botão voltar */
+        #btn-back {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        #btn-back:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <header class="fade-on-load">Certificado 5</header>
+
+    <nav class="fade-on-load">
+        <ul>
+            <li><a href="index.html#sobre">Apresentação</a></li>
+            <li><a href="index.html#contato">Social</a></li>
+            <li><a href="index.html#galeria">Certificados</a></li>
+            <li><a href="perguntas.html">Experiência e Habilidades</a></li>
+        </ul>
+    </nav>
+
+    <!-- Criamos as sessões para cada parte do conteúdo -->
+    <section class="section-sobre fade-on-load">
+        <h1>Introdução à IoT e à Transformação Digital</h1>
+        <p>
+            A Internet das Coisas (IoT) conecta dispositivos físicos à internet, permitindo coleta e troca de dados em tempo real.
+            A transformação digital é o processo de integrar tecnologias digitais em todos os aspectos de uma organização, mudando fundamentalmente como ela opera.
+            <br />
+            Juntas, IoT e transformação digital impulsionam a eficiência, inovação e novos modelos de negócio em diversos setores.
+        </p>
+
+        <p>O que é IoT?</p>
+        <ul>
+            <li>Conexão de objetos: Dispositivos como sensores, wearables e eletrodomésticos inteligentes.</li>
+            <li>Coleta de dados: Geração de informações valiosas para análise.</li>
+            <li>Automação: Processos que ocorrem sem intervenção humana.</li>
+            <li>Aplicações: Casas inteligentes, cidades conectadas, indústria 4.0.</li>
+        </ul>
+    </section>
+
+    <section class="section-sobre fade-on-load">
+        <p>Conceitos básicos:</p>
+        <ul>
+            <li>Transformação digital: Adoção de nuvem, big data e IA para otimizar processos.</li>
+            <li>Protocolos IoT: MQTT, CoAP para comunicação eficiente.</li>
+            <li>Segurança: Proteção contra vulnerabilidades em dispositivos conectados.</li>
+            <li>Benefícios: Redução de custos, melhoria na tomada de decisões e personalização.</li>
+        </ul>
+    </section>
+
+    <button id="btn-back" type="button" onclick="window.location.href='index.html'" style="margin-top:20px;" class="fade-on-load">Voltar ao Início</button>
+
+    <footer class="section-inicio fade-on-load">
+        <p>Protótipos - GitHub</p>
+        <p>Desenvolvido por: Gabriel Hoaska Lima de Queiroz © 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elementos = document.querySelectorAll(".fade-on-load");
+
+            elementos.forEach((el, i) => {
+                el.classList.add("fade-in");
+                el.classList.add(`delay-${(i % 3) + 1}`); // Repete delays 1, 2, 3
+            });
+        });
+    </script>
+</body>
+</html>
